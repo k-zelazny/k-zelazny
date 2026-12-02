@@ -1,16 +1,27 @@
-## Hi there 👋
+# Karol Żelazny
 
-<!--
-**k-zelazny/k-zelazny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer and CEO at [PrestaZone](https://prestazone.pl/). Based in Rzeszów, Poland.
 
-Here are some ideas to get you started:
+Clean code, pragmatic architecture, production systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **E-commerce.** Custom PrestaShop modules and themes, Shopify themes, migrations between platforms.
+- **Business apps.** Dashboards, CRMs and integrations built on TypeScript, Node.js and Postgres.
+- **AI for companies.** Assistants connected to the systems a team already uses.
+
+## Products
+
+| Project | What it is |
+| --- | --- |
+| [PrestaZone](https://prestazone.pl/) | PrestaShop modules, themes and store development. |
+| [AgentZone](https://agentzone.pl/) | A company AI assistant connected to the systems you already use. |
+| [CRM Zone](https://crmzone.pl/) | TODO: one sentence about CRM Zone. |
+
+## Stack
+
+`PHP` `Smarty` `Liquid` `TypeScript` `Node.js` `React` `Preact` `Next.js` `Tailwind CSS` `PostgreSQL` `MySQL` `Supabase` `Cloudflare Workers` `Docker` `Git`
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/k-zelazny) · [Dribbble](https://dribbble.com/k-zelazny) · kontakt@prestazone.pl
