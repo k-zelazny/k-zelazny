@@ -16,7 +16,7 @@ Clean code, pragmatic architecture, production systems.
 | --- | --- |
 | [PrestaZone](https://prestazone.pl/) | PrestaShop modules, themes and store development. |
 | [AgentZone](https://agentzone.pl/) | A company AI assistant connected to the systems you already use. |
-| [CRM Zone](https://crmzone.pl/) | TODO: one sentence about CRM Zone. |
+| [CRM Zone](https://crmzone.pl/) | A CRM system for companies. |
 
 ## Stack
 
